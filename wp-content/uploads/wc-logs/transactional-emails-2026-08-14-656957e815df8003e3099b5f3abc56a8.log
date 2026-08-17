@@ -1,0 +1,12 @@
+2026-08-14T06:46:29+00:00 INFO Email "admin_payment_gateway_enabled" sent CONTEXT: {"email_type":"admin_payment_gateway_enabled","status":"sent","recipient":"scyavuru","WC_Gateway_COD":null}
+2026-08-14T06:49:00+00:00 INFO Email "customer_new_account" for user #2 sent CONTEXT: {"email_type":"customer_new_account","status":"sent","recipient":"hasanbrmf3","user":2}
+2026-08-14T07:10:03+00:00 INFO Email "new_order" for order #90 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"scyavuru","order":90}
+2026-08-14T07:10:04+00:00 INFO Email "customer_on_hold_order" for order #90 sent CONTEXT: {"email_type":"customer_on_hold_order","status":"sent","recipient":"hasanbrmf3","order":90}
+2026-08-14T07:13:23+00:00 INFO Email "customer_completed_order" for order #90 sent CONTEXT: {"email_type":"customer_completed_order","status":"sent","recipient":"hasanbrmf3","order":90}
+2026-08-14T07:15:29+00:00 INFO Email "new_order" for order #92 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"scyavuru","order":92}
+2026-08-14T07:15:29+00:00 INFO Email "customer_on_hold_order" for order #92 sent CONTEXT: {"email_type":"customer_on_hold_order","status":"sent","recipient":"scyavuru","order":92}
+2026-08-14T08:03:00+00:00 INFO Email "new_order" for order #93 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"scyavuru","order":93}
+2026-08-14T08:03:00+00:00 INFO Email "customer_on_hold_order" for order #93 sent CONTEXT: {"email_type":"customer_on_hold_order","status":"sent","recipient":"hasanbrmf3","order":93}
+2026-08-14T08:39:58+00:00 INFO Email "customer_verify_email" for user #2 sent CONTEXT: {"email_type":"customer_verify_email","status":"sent","recipient":"hasanbrmf3","user":2}
+2026-08-14T13:41:07+00:00 INFO Email "new_order" for order #189 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"scyavuru","order":189}
+2026-08-14T13:41:08+00:00 INFO Email "customer_on_hold_order" for order #189 sent CONTEXT: {"email_type":"customer_on_hold_order","status":"sent","recipient":"hasanbrmf3","order":189}
